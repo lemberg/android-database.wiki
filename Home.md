@@ -210,3 +210,5 @@ public class App extends Application {
    }
 }
 ```
+
+See full example on [sample project](https://github.com/lemberg/android-database/tree/master/sample).
