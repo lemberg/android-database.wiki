@@ -160,11 +160,12 @@ public class Contact {
 [Implementation you can find here](https://github.com/lemberg/android-database/blob/master/sample/src/main/java/com/ls/databasedemo/model/db/entity/Contact.java)
 
 Developer should make database manager that encapsulates `DatabaseRegister` and set of DAOs. System should contain only one instance of `DatabaseRegister` to prevent issues related to database working and synchronization. In this case Database Manager can be implemented as singleton pattern.
+
 Example of Database Manager:
 ```java
 public class DatabaseManager {
 
-       private static DatabaseManager INSTANCE;
+    private static DatabaseManager INSTANCE;
 
     public synchronized static void init(Context context) {
         if (INSTANCE == null) {
