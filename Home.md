@@ -23,6 +23,8 @@ public class DatabaseHelper extends BaseSQLiteOpenHelper {
     }
 }
 ```
+[Implementation you can find here](https://github.com/lemberg/android-database/blob/master/sample/src/main/java/com/ls/databasedemo/model/db/DatabaseHelper.java)
+
 Tables structure should be described using `TableInfo`. There should be described table name and a query to create database table.
 
 Structure of the database table:
