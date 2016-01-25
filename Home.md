@@ -1,4 +1,4 @@
-Android Database library gives ability to create and register one or several databases, flexibly manage operations with table information, handle database migration tasks.
+Android Database library enables to create and register one or several databases, flexibly manage operations with table information, handle database migration tasks.
 
 In order to create a database developer just need to describe database structure. For this developer should implement Database Helper extending `BaseSQLiteOpenHelper`.
 
