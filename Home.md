@@ -145,7 +145,7 @@ public class ContactDAO extends BaseDAO<Long, Contact> implements EntityConverte
 ```
 [Implementation you can find here](https://github.com/lemberg/android-database/blob/master/sample/src/main/java/com/ls/databasedemo/model/db/dao/ContactDAO.java)
 
-	Entity Structure that reflects database table structure:
+Entity Structure that reflects database table structure:
 ```java
 public class Contact {
 
