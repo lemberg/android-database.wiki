@@ -74,10 +74,6 @@ public class DatabaseHelper extends MigratableSQLiteOpenHelper {
         map.put(DB_VERSION, new DefaultUpgradeMigrationTask(getTablesInfo(context)));
         return map;
     }
-
-    @Override
-    public void onUpgradeMigrationFailed(Context context, SQLiteDatabase database, int oldVersion, int newVersion) {
-    }
 }
 ```
 [Implementation you can find here](https://github.com/lemberg/android-database/blob/master/sample/src/main/java/com/ls/databasedemo/model/db/DatabaseHelper.java)
