@@ -77,6 +77,8 @@ public class DatabaseHelper extends MigratableSQLiteOpenHelper {
     }
 }
 ```
+[Implementation you can find here](https://github.com/lemberg/android-database/blob/master/sample/src/main/java/com/ls/databasedemo/model/db/DatabaseHelper.java)
+
 The flexible way to manage database operations is implementation Data Access Objects (DAO). Developer should extend `BaseDAO<Key, Entity>` which adds ability to access data of database table. Using DAOs developer can save, update, delete, select data of database table. Developer can add additional functionality into DAO using database controller (`Database`) . It can be got by method getDatabase().
 
 Example of DAO:
@@ -142,6 +144,8 @@ public class ContactDAO extends BaseDAO<Long, Contact> implements EntityConverte
     }
 }
 ```
+[Implementation you can find here](https://github.com/lemberg/android-database/blob/master/sample/src/main/java/com/ls/databasedemo/model/db/dao/ContactDAO.java)
+
 	Entity Structure that reflects database table structure:
 ```java
 public class Contact {
@@ -156,6 +160,8 @@ public class Contact {
 //--------------
 }
 ```
+[Implementation you can find here](https://github.com/lemberg/android-database/blob/master/sample/src/main/java/com/ls/databasedemo/model/db/entity/Contact.java)
+
 Developer should make database manager that encapsulates `DatabaseRegister` and set of DAOs. System should contain only one instance of `DatabaseRegister` to prevent issues related to database working and synchronization. In this case Database Manager can be implemented as singleton pattern.
 Example of Database Manager:
 ```java
@@ -192,6 +198,8 @@ public class DatabaseManager {
 	//--------------
 }
 ```
+[Implementation you can find here](https://github.com/lemberg/android-database/blob/master/sample/src/main/java/com/ls/databasedemo/model/db/DatabaseManager.java)
+
  Database Manager can be initialized in `Application` class, also database instances can be registered there:
 ```java
 public class App extends Application {
