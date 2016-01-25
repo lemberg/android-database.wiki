@@ -121,11 +121,7 @@ public class ContactDAO extends BaseDAO<Long, Contact> implements EntityConverte
     public ContentValues toContentValues(Contact contact) {
         ContentValues contentValues = new ContentValues();
 
-        //for case when user got entity from database where id is autoincrement column
-        if (contact.getId() > 0) {
-            contentValues.put(Tables.Contacts.COLUMN_ID, contact.getId());
-        }
-
+        contentValues.put(Tables.Contacts.COLUMN_ID, contact.getId());
         contentValues.put(Tables.Contacts.COLUMN_FIRST_NAME, contact.getFirstName());
         contentValues.put(Tables.Contacts.COLUMN_LAST_NAME, contact.getLastName());
         contentValues.put(Tables.Contacts.COLUMN_EMAIL, contact.getEmail());
