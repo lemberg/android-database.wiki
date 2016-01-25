@@ -155,7 +155,6 @@ public class Contact {
    private String email;
 
    //getters and setters
-
 }
 ```
 [Implementation you can find here](https://github.com/lemberg/android-database/blob/master/sample/src/main/java/com/ls/databasedemo/model/db/entity/Contact.java)
