@@ -61,10 +61,8 @@ public class Queries {
 Developer can handle database migration while upgrading or downgrading using Migration Tasks. For this developer should extend ` MigratableSQLiteOpenHelper`. In this case for each database version should be made individual migration task.
 ```java
 public class DatabaseHelper extends MigratableSQLiteOpenHelper {
-
-	//--------------
-	//code omitted
-	//--------------
+	
+    //code omitted
 
     public static final int DB_VERSION = 2;
 
@@ -156,9 +154,8 @@ public class Contact {
    private String lastName;
    private String email;
 
-//--------------
-//getters and setters
-//--------------
+   //getters and setters
+
 }
 ```
 [Implementation you can find here](https://github.com/lemberg/android-database/blob/master/sample/src/main/java/com/ls/databasedemo/model/db/entity/Contact.java)
@@ -194,9 +191,8 @@ public class DatabaseManager {
 
         contactDAO = new ContactDAO(databaseRegister);
     }
-	//--------------
-	//code omitted
-	//--------------
+	
+    //code omitted	
 }
 ```
 [Implementation you can find here](https://github.com/lemberg/android-database/blob/master/sample/src/main/java/com/ls/databasedemo/model/db/DatabaseManager.java)
