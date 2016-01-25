@@ -1,6 +1,7 @@
 Android Database library gives ability to create and register one or several databases, flexibly manage operations with table information, handle database migration tasks.
 
 In order to create a database developer just need to describe database structure. For this developer should implement Database Helper extending `BaseSQLiteOpenHelper`.
+
 Example (`DatabaseHelper`):
 ```java
 public class DatabaseHelper extends BaseSQLiteOpenHelper {
@@ -39,6 +40,7 @@ public class Tables {
    }
 }
 ```
+
 SQL query to create database table:
 ```java
 public class Queries {
@@ -53,6 +55,7 @@ public class Queries {
             + ");";
 }
 ```
+
 Developer can handle database migration while upgrading or downgrading using Migration Tasks. For this developer should extend ` MigratableSQLiteOpenHelper`. In this case for each database version should be made individual migration task.
 ```java
 public class DatabaseHelper extends MigratableSQLiteOpenHelper {
